@@ -1,0 +1,4 @@
+__pycache__/
+*.db
+north-star-*.json
+north-star-data/
